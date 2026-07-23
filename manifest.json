@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Kanji Linker",
+  "version": "1.0.0",
+  "description": "Turns every kanji character on a page into a link to its Kanji Alive entry.",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Kanji Linker"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

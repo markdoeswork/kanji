@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <style>
+      body {
+        font: 13px system-ui, sans-serif;
+        width: 220px;
+        margin: 0;
+        padding: 12px;
+      }
+      label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+      label:first-of-type {
+        margin-top: 0;
+      }
+      h1 {
+        font-size: 13px;
+        margin: 0 0 8px;
+      }
+      p {
+        font-size: 11px;
+        color: #666;
+        margin: 8px 0 0;
+      }
+      hr {
+        border: none;
+        border-top: 1px solid #ddd;
+        margin: 12px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Kanji Linker</h1>
+    <label>
+      <input type="checkbox" id="enabled-toggle">
+      Enable kanji links
+    </label>
+    <p>Turn off to remove the links and restore the page to normal.</p>
+    <hr>
+    <label>
+      <input type="checkbox" id="debug-toggle">
+      Debug logging
+    </label>
+    <p>When on, open this tab's DevTools console to see what the extension finds and links.</p>
+    <script src="popup.js"></script>
+  </body>
+</html>
